@@ -19,12 +19,13 @@
 
 ## 🧙 Character Sheet
 
-| Attribute | Value |
-|---|---|
-| **Class** | Code Alchemist |
-| **Level** | 22 |
-| **Guild** | Open Source |
-| **Current Realm** | Machine Learning Engineering |
+| Attribute          | Value                           |
+| ------------------ | ------------------------------- |
+| **Class**          | Code Warlock                    |
+| **Level**          | 22                              |
+| **Guild**          | Open Source                     |
+| **Current Realm**  | Machine Learning Engineering    |
+| **Specialization** | Deep Learning & Computer Vision |
 
 ---
 
@@ -32,52 +33,65 @@
 
 ```text
                          ☽ MOONLIT MOUNTAINS
+                         MACHINE LEARNING
                                   ▲
-                                 / \\
-                    ┌────────────────────────┐
-                    │   TYPESCRIPT KINGDOM   │
-                    └────────────┬───────────┘
-                                 │
-              🌲                 │                 🌊
-         PYTHON FOREST ─────────┼───────── API SEA
-                                 │
-                              🏰 HERE
-                           THE CODE FORGE
-                                 │
+                                 / \
+                                /   \
+                   ┌─────────────────────────┐
+                   │      DEEP LEARNING      │
+                   │   Neural Networks • AI  │
+                   └────────────┬────────────┘
+                                │
+              🌲                │                🧪
+       PYTHON FOREST ───────────┼────────── COMPUTER VISION
+                                │
+                        ⚔ SOFTWARE FORGE
+                       C++ • TypeScript • APIs
+                                │
+                         🏰 HERE
+                      THE CODE FORGE
+                                │
                          🔥 THE CAMPFIRE
 ```
 
-**Known regions**
+### Known Regions
 
-- 🏰 **The Code Forge** — projects and experiments
-- 🌲 **Python Forest** — automation, scripts, data
-- ⚔ **TypeScript Kingdom** — applications and tooling
-- 🌊 **API Sea** — backends, integrations, distributed systems
-- 🌙 **Moonlit Mountains** — things currently being learned
+* 🏰 **The Code Forge** — projects, experiments and engineering
+* 🌲 **Python Forest** — data processing, automation and ML pipelines
+* ⚔ **Software Forge** — C++, TypeScript, APIs and application development
+* 🧠 **Deep Learning Realm** — neural networks, PyTorch and model training
+* 👁️ **Computer Vision** — image processing, segmentation and detection
+* 🌙 **Moonlit Mountains** — mathematics, research and things currently being learned
 
 ---
 
 ## ⚔ Quest Board
 
 ### ✦ Epic Quest
-**Build the next version of the portfolio**  
-`███████░░░ 72%`
+
+**Master Deep Learning & Machine Learning Engineering**
+
+`████████░░ 80%`
 
 ### 🗡 Side Quest
-**Learn Rust**  
-`████░░░░░░ 41%`
+
+**Explore Reinforcement Learning**
+
+`██████░░░░ 60%`
 
 ### 🌿 Daily Quest
-**Complete one leetcode problem**  
+
+**Solve one leetcode problem**
+
 `✓ Completed today`
 
 ---
 
 ## 🔥 The Campfire
 
-> **Currently crafting:** a better developer profile, one spell at a time.
+> **Current expedition:** exploring Deep Learning, Computer Vision and Reinforcement Learning.
 >
-> **Last expedition:** building things that make the web a little more delightful.
+> **Former realm:** web development and TypeScript.
 
 <!-- Replace the text above with automatically generated activity later. -->
 
@@ -85,21 +99,29 @@
 
 ## 🧪 Spellbook
 
-### Elemental Magic
+### 🌿 Core Magic
 
-`Python` · `C++` · `JavaScript`
+`Python` · `C++` · `C#` · `JavaScript`
 
-### Summoning
+### 🧠 Machine Learning
 
-`React` · `Next.js` · `Node.js` · `Docker`
+`PyTorch` · `Scikit-learn` · `NumPy` · `Pandas`
 
-### Alchemy
+### 👁️ Vision Magic
 
-`PostgreSQL` · `Redis` · `REST APIs` · `GraphQL`
+`OpenCV` · `Image Processing` · `Computer Vision`
 
-### Forbidden Arts
+### ⚙️ Engineering
 
-`Legacy code` · `Friday deployments` · `undefined is not a function`
+`Git` · `REST APIs`
+
+### 🔮 Experimental Arts
+
+`Deep Learning` · `Reinforcement Learning` 
+
+### ☠ Forbidden Arts
+
+`Overfitting` · `Data Leakage` · `Friday Deployments` · `Undefined Variables`
 
 ---
 
@@ -110,7 +132,7 @@
 </p>
 
 <p align="center">
-  <i>The dragon grows stronger with every contribution.</i>
+  <i>The dragon grows stronger with every experiment.</i>
 </p>
 
 ---
@@ -125,5 +147,5 @@
 ---
 
 <p align="center">
-  <i>✦ May your builds be green and your bugs easy to banish. ✦</i>
+  <i>✦ May your loss decrease, your gradients converge, and your builds stay green. ✦</i>
 </p>
