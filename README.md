@@ -119,9 +119,11 @@
 
 ## 🐉 The Dragon's Hoard
 
-<p align="center">
+![Mitfort's GitHub stats](https://github-readme-stats-fast.vercel.app/api?username=Mitfort&hide=contribs,prs)
+
+<!-- <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Mitfort&show_icons=true&hide_border=true&theme=transparent" alt="GitHub statistics" />
-</p>
+</p> -->
 
 <p align="center">
   <i>The dragon grows stronger with every contribution.</i>
