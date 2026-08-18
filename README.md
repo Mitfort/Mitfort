@@ -26,15 +26,6 @@
 | **Guild** | Open Source |
 | **Current Realm** | Machine Learning Engineering |
 
-**Arcane Stats**
-
-```text
-⚔ STR  █████████░  89
-◈ INT  ██████████  97
-✦ CHA  ███████░░░  72
-🜁 WIS  ████████░░  84
-```
-
 ---
 
 ## 🗺️ The Realm
