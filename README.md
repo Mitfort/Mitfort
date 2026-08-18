@@ -119,41 +119,6 @@
 
 ---
 
-## 🏆 Achievements
-
-| Achievement | Meaning |
-|---|---|
-| 🩸 **First Blood** | First merged pull request |
-| ⚔ **Open Source Knight** | 100+ contributions |
-| 🐉 **Dragon Slayer** | Closed a legendary issue |
-| 🌟 **Archmage** | 1,000+ commits |
-| 🌙 **Night Owl** | 100 commits after midnight |
-
----
-
-## 📜 Chronicle
-
-<details>
-<summary><b>Year 2026 — The Age of Rust</b></summary>
-
-- Learned the basics of Rust
-- Released a new project
-- Improved open-source tooling
-- Explored better system design
-
-</details>
-
-<details>
-<summary><b>Year 2025 — The Great Refactor</b></summary>
-
-- Rebuilt old projects
-- Learned new frameworks
-- Contributed to open source
-
-</details>
-
----
-
 ## 🐉 The Dragon's Hoard
 
 <p align="center">
@@ -169,9 +134,8 @@
 ## ✉️ Contact the Guild
 
 <p align="center">
-  <a href="https://github.com/YOUR_USERNAME">GitHub</a> ·
-  <a href="https://www.linkedin.com/in/YOUR_USERNAME/">LinkedIn</a> ·
-  <a href="https://YOUR_SITE.example">Portfolio</a>
+  <a href="https://github.com/Mitfort">GitHub</a> ·
+  <a href="https://www.linkedin.com/in/mateusz-poszelężny/">LinkedIn</a> ·
 </p>
 
 ---
