@@ -13,8 +13,6 @@
   <a href="#-the-realm">Realm</a> ·
   <a href="#-quest-board">Quests</a> ·
   <a href="#-spellbook">Spellbook</a> ·
-  <a href="#-achievements">Achievements</a> ·
-  <a href="#-chronicle">Chronicle</a>
 </p>
 
 ---
@@ -24,7 +22,7 @@
 | Attribute | Value |
 |---|---|
 | **Class** | Code Alchemist |
-| **Level** | 27 |
+| **Level** | 22 |
 | **Alignment** | Curious Neutral |
 | **Guild** | Open Source |
 | **Current Realm** | Software Engineering |
@@ -122,7 +120,7 @@
 ## 🐉 The Dragon's Hoard
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&theme=transparent" alt="GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Mitfort&show_icons=true&hide_border=true&theme=transparent" alt="GitHub statistics" />
 </p>
 
 <p align="center">
