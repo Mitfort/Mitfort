@@ -23,9 +23,8 @@
 |---|---|
 | **Class** | Code Alchemist |
 | **Level** | 22 |
-| **Alignment** | Curious Neutral |
 | **Guild** | Open Source |
-| **Current Realm** | Software Engineering |
+| **Current Realm** | Machine Learning Engineering |
 
 **Arcane Stats**
 
@@ -78,12 +77,8 @@
 `████░░░░░░ 41%`
 
 ### 🌿 Daily Quest
-**Make one useful open-source contribution**  
+**Complete one leetcode problem**  
 `✓ Completed today`
-
-### 🐉 Boss Encounter
-**That ancient authentication bug**  
-`STATUS: IN PROGRESS`
 
 ---
 
@@ -101,7 +96,7 @@
 
 ### Elemental Magic
 
-`JavaScript` · `TypeScript` · `Python` · `Rust`
+`Python` · `C++` · `JavaScript`
 
 ### Summoning
 
@@ -119,11 +114,9 @@
 
 ## 🐉 The Dragon's Hoard
 
-![Mitfort's GitHub stats](https://github-readme-stats-fast.vercel.app/api?username=Mitfort&hide=contribs,prs)
-
-<!-- <p align="center">
+<p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Mitfort&show_icons=true&hide_border=true&theme=transparent" alt="GitHub statistics" />
-</p> -->
+</p>
 
 <p align="center">
   <i>The dragon grows stronger with every contribution.</i>
