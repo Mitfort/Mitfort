@@ -1,8 +1,8 @@
 # ✦ The Code Mage ✦
 
-<p align="center">
+<!-- <p align="center">
   <img src="assets/current-realm.svg" alt="The realm changes with the time of day" width="100%" />
-</p>
+</p> -->
 
 <p align="center">
   <i>Welcome, traveler. You have entered the workshop of a wandering code mage.</i>
@@ -125,9 +125,9 @@
 
 ---
 
-## 🐉 The Dragon's Hoard
+<!-- 🐉 The Dragon's Hoard --> 
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Mitfort&show_icons=true&hide_border=true&theme=transparent" alt="GitHub statistics" />
 </p>
 
@@ -135,7 +135,7 @@
   <i>The dragon grows stronger with every experiment.</i>
 </p>
 
----
+--- -->
 
 ## ✉️ Contact the Guild
 
